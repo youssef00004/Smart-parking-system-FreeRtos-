@@ -1,0 +1,182 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ahmed mostafa, simens, LIC=----
+ 
+Tool Versions:
+Toolchain:       MDK-Lite  Version: 5.38.0.0
+Toolchain Path:  C:\Keil_v5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.19
+Assembler:       Armasm.exe V6.19
+Linker/Locator:  ArmLink.exe V6.19
+Library Manager: ArmAr.exe V6.19
+Hex Converter:   FromElf.exe V6.19
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      lmidk-agdi.dll V???
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+C:\Users\Youssef Maged\Desktop\Advanced Embedded project\Embedded project.uvprojx
+Project File Date:  04/13/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.19', folder: 'C:\Keil_v5\ARM\ARMCLANG\Bin'
+Build target 'Target 1'
+Note: source file 'C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/list.c' - object file renamed from '.\Objects\list.o' to '.\Objects\list_1.o'.
+Note: source file 'C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/portable/GCC/ARM_CM4F/port.c' - object file renamed from '.\Objects\port.o' to '.\Objects\port_1.o'.
+Note: source file 'C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/portable/MemMang/heap_4.c' - object file renamed from '.\Objects\heap_4.o' to '.\Objects\heap_4_1.o'.
+Note: source file 'C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/queue.c' - object file renamed from '.\Objects\queue.o' to '.\Objects\queue_1.o'.
+Note: source file 'C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/tasks.c' - object file renamed from '.\Objects\tasks.o' to '.\Objects\tasks_1.o'.
+compiling gate_system.c...
+../embedded project/main.c(52): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xButtonQueue != NULL);
+                                      ^
+../embedded project/main.c(55): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xLEDQueue != NULL);
+                                   ^
+../embedded project/main.c(64): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xObstacleSemaphore != NULL);
+                                            ^
+../embedded project/main.c(67): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xOpenLimitSemaphore != NULL);
+                                             ^
+../embedded project/main.c(70): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xClosedLimitSemaphore != NULL);
+                                               ^
+../embedded project/main.c(76): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xGateStateMutex != NULL);
+                                         ^
+../embedded project/main.c(99): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xRet == pdPASS);
+                                ^
+../embedded project/main.c(107): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xRet == pdPASS);
+                                ^
+../embedded project/main.c(115): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xRet == pdPASS);
+                                ^
+../embedded project/main.c(123): warning: empty expression statement has no effect; remove unnecessary ';' to silence this warning [-Wextra-semi-stmt]
+    configASSERT(xRet == pdPASS);
+                                ^
+../embedded project/main.c(91): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+    BaseType_t xRet;
+               ^
+../embedded project/main.c(133): warning: 'return' will never be executed [-Wunreachable-code-return]
+    return 0;
+           ^
+12 warnings generated.
+compiling main.c...
+../embedded project/tasks/gate_control_task.c(240): warning: default label in switch which covers all enumeration values [-Wcovered-switch-default]
+            default:
+            ^
+../embedded project/tasks/gate_control_task.c(252): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+        typedef enum { EFF_NONE, EFF_OPEN, EFF_CLOSE, EFF_STOP } EffCmd_t;
+                ^
+../embedded project/tasks/gate_control_task.c(51): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+    ButtonEvent_t xEvent;
+                  ^
+../embedded project/tasks/gate_control_task.c(48): warning: function 'vGateControlTask' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+4 warnings generated.
+compiling gate_control_task.c...
+../embedded project/tasks/input_task.c(24): warning: padding size of 'BtnHW_t' with 3 bytes to alignment boundary [-Wpadded]
+typedef struct {
+        ^
+../embedded project/tasks/input_task.c(140): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+                TickType_t xHeldFor = xNow - xPressTime[i];
+                           ^
+../embedded project/tasks/input_task.c(81): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+    static uint8_t    ucDebounceCount[NUM_CTRL_BUTTONS] = {0};
+                      ^
+../embedded project/tasks/input_task.c(82): warning: unused variable 'ucDebouncedState' [-Wunused-variable]
+    static uint8_t    ucDebouncedState[NUM_CTRL_BUTTONS]= {0}; /* 1=pressed  */
+                      ^
+../embedded project/tasks/input_task.c(77): warning: function 'vInputTask' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+5 warnings generated.
+compiling input_task.c...
+../embedded project/tasks/led_control_task.c(56): warning: default label in switch which covers all enumeration values [-Wcovered-switch-default]
+            default:
+            ^
+../embedded project/tasks/led_control_task.c(28): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+    GateState_t eCmd;
+                ^
+../embedded project/tasks/led_control_task.c(25): warning: function 'vLEDControlTask' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+3 warnings generated.
+compiling led_control_task.c...
+../embedded project/tasks/safety_task.c(22): warning: mixing declarations and code is incompatible with standards before C99 [-Wdeclaration-after-statement]
+    static uint8_t ucObstaclePrev    = 0U;
+                   ^
+../embedded project/tasks/safety_task.c(18): warning: function 'vSafetyTask' could be declared with attribute 'noreturn' [-Wmissing-noreturn]
+{
+^
+2 warnings generated.
+compiling safety_task.c...
+linking...
+Program Size: Code=16194 RO-data=734 RW-data=4 ZI-data=17352  
+".\Objects\Embedded project.axf" - 0 Error(s), 26 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS.6.3.0.pack
+                ARM.CMSIS.6.3.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 6.2.0
+
+Package Vendor: ARM
+                https://www.keil.com/pack/ARM.CMSIS-FreeRTOS.11.2.0.pack
+                ARM.CMSIS-FreeRTOS.11.2.0
+                Bundle of FreeRTOS for Cortex-M and Cortex-A
+   * Component: Core Variant: Cortex-M Version: 11.2.0
+   * Component: Heap Variant: Heap_4 Version: 11.2.0
+
+Package Vendor: Keil
+                http://www.keil.com/pack/Keil.TM4C_DFP.1.1.0.pack
+                Keil.TM4C_DFP.1.1.0
+                Texas Instruments Tiva C Series Device Support and Examples
+   * Component: Startup Version: 1.0.1
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_Target_1
+  C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/CMSIS/RTOS2/FreeRTOS/Include
+  C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/include
+  C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS-FreeRTOS/11.2.0/Source/portable/GCC/ARM_CM4F
+  C:/Users/Youssef Maged/AppData/Local/Arm/Packs/ARM/CMSIS/6.3.0/CMSIS/Core/Include
+  C:/Users/Youssef Maged/AppData/Local/Arm/Packs/Keil/TM4C_DFP/1.1.0/Device/Include/TM4C123
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM.FreeRTOS::RTOS:Core:Cortex-M:11.2.0
+      Include file:  Source/include/FreeRTOS.h
+      Include file:  Source/include/task.h
+      Include file:  Source/include/queue.h
+      Include file:  Source/include/semphr.h
+      Source file:   Source/list.c
+      Source file:   Source/queue.c
+      Source file:   Source/tasks.c
+      Source file:   Source/portable/GCC/ARM_CM4F/port.c
+      Source file:   CMSIS/RTOS2/FreeRTOS/Source/freertos_evr.c
+
+   * Component: ARM.FreeRTOS::RTOS:Heap:Heap_4:11.2.0
+      Source file:   Source/portable/MemMang/heap_4.c
+
+   * Component: ARM::CMSIS:CORE:6.2.0
+
+   * Component: Keil::Device:Startup:1.0.1
+      Include file:  Device/Include/TM4C123/TM4C123.h
+      Source file:   Device/Source/system_TM4C123.c
+      Source file:   Device/Source/ARM/startup_TM4C123.s
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
